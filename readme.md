@@ -237,6 +237,8 @@ December 5, 2026 at 04:48:02 AM UTC
 
 ### Written Tutorials
 
+- [Auditing witness outputs before a post-quantum wallet migration](https://github.com/Blackcoin-Dev/Blackcoin/blob/a87f7bf139c5e6d7b35d85ada45f94c6b5b0d338/doc/quantum-witness-inventory-acceptance.md) (Blackcoin-Dev): a worked procedure for tying a UTXO snapshot to a specific software build and distinguishing output format from authenticated origin.
+
 ### Video Tutorials
 
 ## Contributing
