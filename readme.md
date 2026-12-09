@@ -35,12 +35,12 @@ To ensure the community stays current with ongoing advances, the repository is c
 Whether you are a researcher exploring lattice reductions, a developer implementing post-quantum TLS, or a policy expert preparing for the quantum transition, this resource provides a centralized and evolving platform to explore the rapidly expanding landscape of quantum-safe cryptography.
 
 ## Last Updated
-December 8, 2026 at 08:43:22 AM UTC
+December 9, 2026 at 08:03:32 AM UTC
 
 
 ## Theorem
 
-## Papers (190)
+## Papers (191)
 - [AI-Driven Post-Quantum Cryptography for Cyber-Resilient V2X Communication in Transportation Cyber-Physical Systems](https://arxiv.org/abs/2510.08496)
 - [Obfuscated Quantum and Post-Quantum Cryptography](https://arxiv.org/abs/2508.07635)
 - [Hybrid Schemes of NIST Post-Quantum Cryptography Standard Algorithms and Quantum Key Distribution for Key Exchange and Digital Signature](https://arxiv.org/abs/2510.02379)
@@ -231,6 +231,7 @@ December 8, 2026 at 08:43:22 AM UTC
 - [PQCMigrate-Bench: Can LLM Agents perform Real-World Post-Quantum Cryptographic Migrations?](https://arxiv.org/abs/2612.06106)
 - [Exploring The Industry Transition To Post-Quantum Cryptography](https://arxiv.org/abs/2612.07544)
 - [Can AI Migrate Us to the Post-Quantum Era? A Survey of Trustworthy Cryptographic Asset Discovery, Migration, and Security Assurance](https://arxiv.org/abs/2612.11211)
+- [Topology-Induced Equilibrium-SAT-Based Post-Quantum Cryptography](https://arxiv.org/abs/2612.12393)
 
 
 ## Library
