@@ -241,6 +241,7 @@ December 24, 2026 at 03:46:42 AM UTC
 
 
 ## Library
+- [PQMagic](https://github.com/pqcrypto-cn/PQMagic) - Pure C11 post-quantum cryptography library supporting NIST FIPS 203/204/205 (ML-KEM, ML-DSA, SLH-DSA) alongside Aigis-Enc, Aigis-Sig and SPHINCS-Alpha, with SM3 and SHAKE/SHA3 modes; maintained by research teams at Shanghai Jiao Tong University and East China Normal University. Apache-2.0.
 
 ## Tutorial
 
