@@ -246,6 +246,8 @@ December 26, 2026 at 03:29:15 AM UTC
 
 ### Written Tutorials
 
+- [Harvest now, decrypt later: the quantum attack that starts before the computer exists](https://blog.trstctl.com/harvest-now-decrypt-later) — A worked example of checking hybrid TLS key exchange with OpenSSL.
+
 ### Video Tutorials
 
 ## Contributing
