@@ -35,12 +35,12 @@ To ensure the community stays current with ongoing advances, the repository is c
 Whether you are a researcher exploring lattice reductions, a developer implementing post-quantum TLS, or a policy expert preparing for the quantum transition, this resource provides a centralized and evolving platform to explore the rapidly expanding landscape of quantum-safe cryptography.
 
 ## Last Updated
-December 28, 2026 at 03:30:11 AM UTC
+December 29, 2026 at 05:01:07 AM UTC
 
 
 ## Theorem
 
-## Papers (197)
+## Papers (198)
 - [AI-Driven Post-Quantum Cryptography for Cyber-Resilient V2X Communication in Transportation Cyber-Physical Systems](https://arxiv.org/abs/2510.08496)
 - [Obfuscated Quantum and Post-Quantum Cryptography](https://arxiv.org/abs/2508.07635)
 - [Hybrid Schemes of NIST Post-Quantum Cryptography Standard Algorithms and Quantum Key Distribution for Key Exchange and Digital Signature](https://arxiv.org/abs/2510.02379)
@@ -238,6 +238,7 @@ December 28, 2026 at 03:30:11 AM UTC
 - [Channel-Assisted Efficient Post-Quantum Cryptography for Wireless Networks: A Survey and Research Roadmap](https://arxiv.org/abs/2612.28373)
 - [Can You Track Your Post-Quantum Migration? Lessons from a Ground-Truth Testbed for PQC Readiness Tools](https://arxiv.org/abs/2612.35590)
 - [On the Impact of Quantum-Safe Authentication for Safety-Critical V2X Communications](https://arxiv.org/abs/2612.33376)
+- [Reconfigurable Keccak Implementation in 65nm for Post-Quantum Applications](https://arxiv.org/abs/2612.41766)
 
 
 ## Library
